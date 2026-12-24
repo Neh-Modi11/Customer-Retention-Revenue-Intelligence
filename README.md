@@ -128,4 +128,4 @@ The following screenshots demonstrate the Customer Retention & Revenue Intellige
 
 ### Application Interface
 
-![Application Screenshot 1](screenshots/CIARR/Screenshot%20filename.png)
+![Application Screenshots ](screenshots/CIARR/Screenshot%20filename.png)
