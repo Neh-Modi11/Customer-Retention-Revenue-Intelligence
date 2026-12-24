@@ -58,3 +58,83 @@ Customer_Intelligence_Final_Project/
 ├── requirements.txt
 ├── README.md
 └── .gitignore
+
+## Installation & Execution
+
+Follow these steps to run the project on your local machine.
+
+## Installation & Execution
+
+Follow these steps to run the project on your local machine.
+
+### Step 1: Clone the Repository
+
+```bash
+git clone https://github.com/Neh-Modi11/Customer-Retention-Revenue-Intelligence.git
+```
+
+### Step 2: Navigate to the Project Directory
+
+```bash
+cd Customer-Retention-Revenue-Intelligence
+```
+
+### Step 3: Create a Virtual Environment
+
+```bash
+python -m venv .venv
+```
+
+### Step 4: Activate the Virtual Environment
+
+For Windows PowerShell:
+
+```powershell
+.venv\Scripts\Activate.ps1
+```
+
+### Step 5: Install Required Dependencies
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+### Step 6: Run the Streamlit Application
+
+```bash
+python -m streamlit run app.py
+```
+
+The application will open in your browser at:
+
+http://localhost:8501
+
+---
+
+## Project Objectives
+
+- Predict customer churn using machine learning algorithms.
+- Forecast future revenue based on customer data.
+- Analyze customer behaviour and identify important patterns.
+- Perform customer segmentation for better business understanding.
+- Evaluate machine learning models using performance metrics.
+- Provide model explainability and hyperparameter tuning capabilities.
+- Generate business intelligence insights through interactive dashboards.
+- Support data-driven customer retention and business decisions.
+
+---
+
+## Author
+
+**Neh Modi**
+
+Computer Engineering Student
+
+**GitHub:** [Neh-Modi11](https://github.com/Neh-Modi11)
+
+**Project Repository:** [Customer Retention & Revenue Intelligence](https://github.com/Neh-Modi11/Customer-Retention-Revenue-Intelligence)
+
+---
+
+If you find this project useful, consider giving it a star!
+
