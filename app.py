@@ -36,7 +36,36 @@ st.markdown("""
 <style>
 :root { --ink:#17263d; --muted:#607086; --line:#dfe6ef; --canvas:#f5f7fb; --navy:#17304d; --teal:#2f7890; }
 .stApp { background:linear-gradient(180deg,#f8fafd 0%,#f1f5fa 100%); color:var(--ink); }
-.block-container { max-width:1560px; padding:1.15rem 1.7rem 2rem; }
+.block-container {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding-top: 1.5rem !important;
+    padding-bottom: 2rem !important;
+    padding-left: 1.2rem !important;
+    padding-right: 1.2rem !important;
+    box-sizing: border-box !important;
+}
+/* Responsive dashboard columns */
+[data-testid="stHorizontalBlock"] {
+    flex-wrap: wrap !important;
+    gap: 0.8rem !important;
+}
+
+[data-testid="stHorizontalBlock"] > [data-testid="column"] {
+    min-width: 0 !important;
+    flex: 1 1 220px !important;
+}
+
+/* Prevent dashboard cards from overflowing */
+[data-testid="stMetric"] {
+    width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+}
+
+[data-testid="stMetricValue"] {
+    overflow-wrap: anywhere !important;
+}
 [data-testid="stHeader"] { background:rgba(248,250,253,.96); border-bottom:1px solid #e7edf4; }
 [data-testid="stSidebar"] { background:#ffffff; border-right:1px solid #e1e8f0; }
 [data-testid="stSidebar"] > div:first-child { padding:.95rem .8rem 1.2rem; }
