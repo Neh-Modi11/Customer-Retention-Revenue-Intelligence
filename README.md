@@ -1,29 +1,60 @@
 # Customer Retention & Revenue Intelligence
 
-## Run on Windows PowerShell
+An interactive machine learning application for customer churn prediction, revenue forecasting, customer segmentation, and business intelligence.
 
-Open this extracted folder in VS Code (the folder containing `app.py` and `requirements.txt`).
+## Project Overview
 
-```powershell
-python -m venv .venv
-.venv\\Scripts\\Activate.ps1
-python -m pip install -r requirements.txt
-python -m streamlit run app.py
-```
+Customer Retention & Revenue Intelligence is a Python-based application developed using Streamlit and Machine Learning.
 
-If PowerShell blocks virtual-environment activation, skip the activation command and use:
+The application helps analyze customer behaviour, identify potential customer churn, predict revenue trends, and generate useful business insights through interactive dashboards.
 
-```powershell
-.venv\\Scripts\\python.exe -m pip install -r requirements.txt
-.venv\\Scripts\\python.exe -m streamlit run app.py
-```
+## Key Features
 
-Open http://localhost:8501 if the browser does not open automatically.
+The application contains 14 modules:
 
-## Included modules
+1. Overview Dashboard
+2. Data Quality & Exploratory Data Analysis
+3. Customer Churn Prediction
+4. Revenue Prediction
+5. Model Evaluation
+6. Customer Segmentation
+7. Explainability & Model Tuning
+8. Customer Intelligence & Business Intelligence
+9. Revenue Scenarios
+10. Cohort & Profitability Analysis
+11. Batch Prediction
+12. Monitoring & Model Versions
+13. Reports & History
+14. Feature Catalogue
 
-Overview; Data Quality & EDA; Churn Prediction; Revenue Prediction; Model Evaluation; Customer Segmentation; Explainability & Tuning; Customer Intelligence; Revenue Scenarios; Cohort & Profitability; Batch Prediction; Monitoring & Model Versions; Reports & History; Feature Catalogue.
+## Technologies Used
 
-## Data
+- Python
+- Streamlit
+- Pandas
+- NumPy
+- Scikit-learn
+- Matplotlib
+- Seaborn
+- Joblib
+- ReportLab
 
-The project includes synthetic demo data at `data/raw/demo_customers.csv`. You can upload your own CSV from the sidebar. Expected modelling targets are `churn` (0/1) and `revenue_next_90d` (numeric). This is an educational portfolio project; validate models before business use.
+## Project Structure
+
+```text
+Customer_Intelligence_Final_Project/
+│
+├── data/
+│   └── raw/
+│       └── demo_customers.csv
+│
+├── models/
+├── outputs/
+├── src/
+│   ├── __init__.py
+│   └── data_utils.py
+│
+├── app.py
+├── requirements.txt
+├── README.md
+└── .gitignore
