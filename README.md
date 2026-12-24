@@ -27,3 +27,11 @@ Overview; Data Quality & EDA; Churn Prediction; Revenue Prediction; Model Evalua
 ## Data
 
 The project includes synthetic demo data at `data/raw/demo_customers.csv`. You can upload your own CSV from the sidebar. Expected modelling targets are `churn` (0/1) and `revenue_next_90d` (numeric). This is an educational portfolio project; validate models before business use.
+
+## Application Screenshots
+
+The following screenshots demonstrate the Customer Retention & Revenue Intelligence application, including its dashboards, machine learning modules, customer analytics and reporting features.
+
+### Application Interface
+
+![Application Screenshot 1](screenshots/CIARR/Screenshot%20filename.png)
